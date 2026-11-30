@@ -5,5 +5,6 @@ Short videos for the words the channel uses all the time.
 | Notebook | Video | Published |
 |---|---|---|
 | [`s1_what_a_backtest_is.ipynb`](s1_what_a_backtest_is.ipynb) | [228 Trades, 228 Winners. What a Backtest Really Is](https://youtu.be/_XfqFv38_Co) | 2026-11-13 |
+| [`s2_what_a_future_is.ipynb`](s2_what_a_future_is.ipynb) | [Nothing Was Delivered. The Money Moved Anyway. What a Future Is](https://youtu.be/rtthWT1AiQk) | 2026-12-01 |
 
 Every notebook uses seeded, synthetic data. Nothing here is financial advice: see [DISCLAIMER](../../DISCLAIMER.md).
