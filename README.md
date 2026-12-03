@@ -9,7 +9,7 @@ This repository holds the free notebooks behind the QuantWall videos, plus the c
 - Contact: hello@quantwall.org
 - Website: https://quantwall.org (domain registered; site not built yet)
 
-> Education only. Not financial advice. Every number is computed from seeded, synthetic data. See [DISCLAIMER](DISCLAIMER.md).
+> Education only. Not financial advice. Numbers are computed from seeded, synthetic data unless a notebook says otherwise. See [DISCLAIMER](DISCLAIMER.md).
 
 ## How the notebooks work
 
@@ -71,6 +71,14 @@ What happens when an AI helps you test an idea.
 | Notebook | Video | Published |
 |---|---|---|
 | [`57_ai_desk_on_noise`](notebooks/ai/57_ai_desk_on_noise.ipynb) | [We Fed a Viral "AI Trading Desk" Fake Markets. It Approved 42 Trades.](https://youtu.be/cr0yMdmxPV0) | 2026-11-12 |
+
+### Specials
+
+One-off videos.
+
+| Notebook | Video | Published |
+|---|---|---|
+| [`buffett_record`](notebooks/specials/buffett_record.ipynb) | [Was Warren Buffett Lucky? We Tested His 60-Year Record](https://youtu.be/k9108qBUwAY) | 2026-12-03 |
 
 ## Repository layout
 
