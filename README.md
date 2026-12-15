@@ -57,6 +57,7 @@ Can you trust the numbers underneath a backtest?
 | Notebook | Video | Published |
 |---|---|---|
 | [`10_can_i_trust_this_data`](notebooks/data/10_can_i_trust_this_data.ipynb) | [This Backtest Made 6% a Year on Fake Companies (Survivorship Bias)](https://youtu.be/481hrQRRyKc) | 2026-11-20 |
+| [`13_the_audit`](notebooks/data/13_the_audit.ipynb) | [Is Your Price Data Lying? 6 Checks to Run Before Any Backtest](https://youtu.be/h_uIQLS3_-s) | 2026-12-15 |
 
 ### The wall
 
