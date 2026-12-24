@@ -77,6 +77,7 @@ What happens when an AI helps you test an idea.
 |---|---|---|
 | [`57_ai_desk_on_noise`](notebooks/ai/57_ai_desk_on_noise.ipynb) | [We Fed a Viral "AI Trading Desk" Fake Markets. It Approved 42 Trades.](https://youtu.be/cr0yMdmxPV0) | 2026-11-12 |
 | [`53_five_bugs`](notebooks/ai/53_five_bugs.ipynb) | [The 5 Bugs AI Writes Into Your Backtest (And How to Catch Them)](https://youtu.be/yeweBcnPcP4) | 2026-12-18 |
+| [`54_machine_speed`](notebooks/ai/54_machine_speed.ipynb) | [An AI Agent Tried 8,000 Strategies Overnight. Here's What It Found in Pure Noise](https://youtu.be/Lkwv0TkmA9Y) | 2026-12-25 |
 
 ### Specials
 
